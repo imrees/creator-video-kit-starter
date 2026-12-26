@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "openscreen": {
+      "command": "${CLAUDE_PLUGIN_ROOT}/servers/openscreen-launch",
+      "args": [
+        "mcp"
+      ]
+    },
+    "elevenlabs": {
+      "type": "http",
+      "url": "https://api.elevenlabs.io/v1/mcp-creative"
+    }
+  }
+}

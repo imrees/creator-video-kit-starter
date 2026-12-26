@@ -1,0 +1,22 @@
+{
+  "name": "creator-video-kit-starter",
+  "displayName": "Creator Video Kit Starter",
+  "version": "0.1.0-beta.10",
+  "description": "Tell Claude what video to make, or ask it what to record next. It records your screen and camera with OpenScreen, or takes a camera clip or a web page, plans it with you, edits it, checks it, and hands you the finished video. Free, for Apple silicon Macs.",
+  "author": {
+    "name": "Rees Gargi",
+    "url": "https://reesgargi.com"
+  },
+  "keywords": [
+    "screen recording",
+    "openscreen",
+    "video",
+    "talking head",
+    "face video",
+    "site video",
+    "storyboard",
+    "next video",
+    "thumbnail",
+    "two cameras"
+  ]
+}

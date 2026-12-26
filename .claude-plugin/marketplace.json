@@ -1,0 +1,17 @@
+{
+  "name": "creator-video-kit",
+  "owner": {
+    "name": "Rees Gargi",
+    "url": "https://reesgargi.com"
+  },
+  "plugins": [
+    {
+      "name": "creator-video-kit-starter",
+      "source": "./",
+      "description": "Tell Claude what video to make. It records, plans, edits, checks and hands you the finished video. Free, for Apple silicon Macs."
+    }
+  ],
+  "metadata": {
+    "description": "Creator Video Kit Starter by Rees Gargi: make finished videos by talking to Claude."
+  }
+}
