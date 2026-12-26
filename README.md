@@ -61,7 +61,11 @@ Five skills (Next Video, OpenScreen Studio, Face Video, Site Video, Explainer Li
 
 ## Music
 
-The kit comes with five tracks you can use in any video, client work included: Funshine, Study and Relax and Beat One by Kevin MacLeod, Busybody and Mysterious Lights by Bryan Teoh. They are in the public domain (CC0), from FreePD.com. Add your own tracks whenever you like.
+The kit comes with five tracks by Professor Gargi, one for each mood: upbeat, playful, curious, calm and punchy. Use them in any video you make, client work included, without credit. Add your own tracks whenever you like.
+
+## Show what you made
+
+Made a video with the kit that you're proud of? Send the link to iam@reesgargi.com. The best ones go in the public playlist of examples, with your name and a link to your channel.
 
 ## Licence
 

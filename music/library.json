@@ -1,71 +1,67 @@
 [
   {
-    "title": "Funshine",
-    "file": "funshine.mp3",
+    "title": "Midtempo Spark",
+    "file": "midtempo-spark.mp3",
     "mood": [
-      "upbeat",
-      "warm"
+      "upbeat"
     ],
     "bpm": 95,
-    "seconds": 165,
-    "lufs": -16.45,
-    "source": "FreePD.com (archive.org/details/freepd), by Kevin MacLeod",
-    "licence": "Public domain, CC0 1.0: free for any use, no credit needed",
+    "seconds": 81,
+    "lufs": -15.65,
+    "source": "Professor Gargi. Comes with Creator Video Kit",
+    "licence": "Free to use in any video you make, client work included. Not for sale or re-release as music on its own.",
     "used": []
   },
   {
-    "title": "Busybody",
-    "file": "busybody.mp3",
+    "title": "Bouncy Background Groove",
+    "file": "bouncy-background-groove.mp3",
     "mood": [
       "playful"
     ],
-    "bpm": 135,
-    "seconds": 86,
-    "lufs": -16.22,
-    "source": "FreePD.com (archive.org/details/freepd), by Bryan Teoh",
-    "licence": "Public domain, CC0 1.0: free for any use, no credit needed",
+    "bpm": 100,
+    "seconds": 78,
+    "lufs": -16.03,
+    "source": "Professor Gargi. Comes with Creator Video Kit",
+    "licence": "Free to use in any video you make, client work included. Not for sale or re-release as music on its own.",
     "used": []
   },
   {
-    "title": "Mysterious Lights",
-    "file": "mysterious-lights.mp3",
+    "title": "Nocturnal Lift",
+    "file": "nocturnal-lift.mp3",
     "mood": [
-      "curious",
+      "curious"
+    ],
+    "bpm": 92,
+    "seconds": 132,
+    "lufs": -15.7,
+    "source": "Professor Gargi. Comes with Creator Video Kit",
+    "licence": "Free to use in any video you make, client work included. Not for sale or re-release as music on its own.",
+    "used": []
+  },
+  {
+    "title": "Night Calm",
+    "file": "night-calm.mp3",
+    "mood": [
       "calm"
     ],
-    "bpm": 88,
-    "seconds": 179,
-    "lufs": -16.53,
-    "source": "FreePD.com (archive.org/details/freepd), by Bryan Teoh",
-    "licence": "Public domain, CC0 1.0: free for any use, no credit needed",
+    "bpm": 152,
+    "seconds": 180,
+    "lufs": -15.73,
+    "source": "Professor Gargi. Comes with Creator Video Kit",
+    "licence": "Free to use in any video you make, client work included. Not for sale or re-release as music on its own.",
     "used": []
   },
   {
-    "title": "Study and Relax",
-    "file": "study-and-relax.mp3",
+    "title": "Nocturnal Swagger",
+    "file": "nocturnal-swagger.mp3",
     "mood": [
-      "calm",
-      "warm"
+      "punchy"
     ],
-    "bpm": 72,
-    "seconds": 180,
-    "lufs": -16.7,
-    "source": "FreePD.com (archive.org/details/freepd), by Kevin MacLeod",
-    "licence": "Public domain, CC0 1.0: free for any use, no credit needed",
-    "used": []
-  },
-  {
-    "title": "Beat One",
-    "file": "beat-one.mp3",
-    "mood": [
-      "punchy",
-      "serious"
-    ],
-    "bpm": 80,
-    "seconds": 180,
-    "lufs": -16.46,
-    "source": "FreePD.com (archive.org/details/freepd), by Kevin MacLeod",
-    "licence": "Public domain, CC0 1.0: free for any use, no credit needed",
+    "bpm": 105,
+    "seconds": 122,
+    "lufs": -15.3,
+    "source": "Professor Gargi. Comes with Creator Video Kit",
+    "licence": "Free to use in any video you make, client work included. Not for sale or re-release as music on its own.",
     "used": []
   }
 ]
