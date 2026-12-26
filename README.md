@@ -59,6 +59,10 @@ The kit never uploads, posts or deletes anything by itself.
 
 Five skills (Next Video, OpenScreen Studio, Face Video, Site Video, Explainer Lite), a working guide Claude follows (`scripts/GUIDE.md`), the scripts that do the checks, a plain set of video parts for Remotion, and a small launcher that starts OpenScreen. There's an optional connection to ElevenLabs for a voice. Nothing goes through it until you sign in.
 
+## Music
+
+The kit comes with five tracks you can use in any video, client work included: Funshine, Study and Relax and Beat One by Kevin MacLeod, Busybody and Mysterious Lights by Bryan Teoh. They are in the public domain (CC0), from FreePD.com. Add your own tracks whenever you like.
+
 ## Licence
 
 Free to use for your own videos, client work included. You may not resell or republish the kit. The full text is in `LICENSE`.

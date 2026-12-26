@@ -2,6 +2,7 @@
 //
 //   node kit/music.mjs add "<track>" --title "Curious Documentary" --mood curious,calm --source "Envato" --licence "..."
 //   node kit/music.mjs list
+//   node kit/music.mjs starter "<this plugin's folder>/music"      once: the kit's own five free tracks go into the library
 //   node kit/music.mjs pick --mood playful,funny --seconds 80     the tracks that fit, best first, with the reason
 //   node kit/music.mjs used "Curious Documentary" --video 2026-12-23-hey-plugin      after the user said yes to it
 //
@@ -59,8 +60,22 @@ if (cmd === 'add') {
   }).filter((t) => t.score > 0).sort((a, b) => b.score - a.score);
   const fits = ranked.filter((t) => t.fits);
   done('MUSIC', {status: fits.length ? 'ok' : 'look', mood: want, choices: ranked.slice(0, 4),
-    say: fits.length ? 'take the first one unless the picture says otherwise, and tell the user in one line, before the full render, which track it is and why' : lib.length ? 'no saved track has this mood. Do not take the nearest one out of habit: find one in the user\'s stock library or make one with a tool they switched on, then add it here' : 'the library is empty: use a track the user gives, their stock library, or a tool they switched on, then add it here'});
+    say: fits.length ? 'take the first one unless the picture says otherwise, and tell the user in one line, before the full render, which track it is and why' : lib.length ? 'no saved track has this mood. If the kit\'s own five tracks are not in the library yet, add them first (music.mjs starter). Do not take the nearest one out of habit: find one in the user\'s stock library or make one with a tool they switched on, then add it here' : 'the library is empty: use a track the user gives, their stock library, or a tool they switched on, then add it here'});
 } else if (cmd === 'used') {
   const t = lib.find((x) => x.title.toLowerCase() === String(what ?? '').toLowerCase()); if (!t) fail(`no track called "${what}" in the library`, 2); if (!o.video) fail('say which video: --video <project folder name>', 2);
   if (!t.used.some((u) => u.video === String(o.video))) t.used.push({video: String(o.video), date: new Date().toISOString().slice(0, 10)}); save(); done('MUSIC', {status: 'ok', title: t.title, used: t.used});
-} else fail('usage: node kit/music.mjs add|list|pick|used', 2);
+} else if (cmd === 'starter') {
+  // The kit ships five public-domain tracks in the folder "music" at the top of the plugin, beside "scripts". They go into the
+  // channel's library once, with their source and licence, so a new user never gets a silent video for want of a track.
+  const from = what && path.resolve(what), theirs = from && path.join(from, 'library.json');
+  if (!from || !fs.existsSync(theirs)) fail('give the kit\'s music folder: node kit/music.mjs starter "<the plugin\'s folder>/music"  (it is beside the scripts folder this kit was copied from)', 2);
+  const added = [], had = [];
+  for (const t of JSON.parse(fs.readFileSync(theirs, 'utf8'))) {
+    if (lib.some((x) => x.title.toLowerCase() === t.title.toLowerCase())) { had.push(t.title); continue; }
+    const src = path.join(from, t.file), to = path.join(dir, t.file); if (!fs.existsSync(src)) continue;
+    fs.mkdirSync(dir, {recursive: true}); if (!fs.existsSync(to)) fs.copyFileSync(src, to);
+    lib.push({...t, used: []}); added.push(t.title);
+  }
+  if (added.length) save();
+  done('MUSIC', {status: 'ok', added, already_there: had, tracks: lib.length, say: added.length ? `${added.length} free tracks are in the library now (public domain, no credit needed). Pick with  music.mjs pick  as for any video, and tell the user they can add their own.` : 'the kit\'s tracks were in the library already'});
+} else fail('usage: node kit/music.mjs add|list|pick|used|starter', 2);

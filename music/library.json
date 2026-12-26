@@ -1,0 +1,71 @@
+[
+  {
+    "title": "Funshine",
+    "file": "funshine.mp3",
+    "mood": [
+      "upbeat",
+      "warm"
+    ],
+    "bpm": 95,
+    "seconds": 165,
+    "lufs": -16.45,
+    "source": "FreePD.com (archive.org/details/freepd), by Kevin MacLeod",
+    "licence": "Public domain, CC0 1.0: free for any use, no credit needed",
+    "used": []
+  },
+  {
+    "title": "Busybody",
+    "file": "busybody.mp3",
+    "mood": [
+      "playful"
+    ],
+    "bpm": 135,
+    "seconds": 86,
+    "lufs": -16.22,
+    "source": "FreePD.com (archive.org/details/freepd), by Bryan Teoh",
+    "licence": "Public domain, CC0 1.0: free for any use, no credit needed",
+    "used": []
+  },
+  {
+    "title": "Mysterious Lights",
+    "file": "mysterious-lights.mp3",
+    "mood": [
+      "curious",
+      "calm"
+    ],
+    "bpm": 88,
+    "seconds": 179,
+    "lufs": -16.53,
+    "source": "FreePD.com (archive.org/details/freepd), by Bryan Teoh",
+    "licence": "Public domain, CC0 1.0: free for any use, no credit needed",
+    "used": []
+  },
+  {
+    "title": "Study and Relax",
+    "file": "study-and-relax.mp3",
+    "mood": [
+      "calm",
+      "warm"
+    ],
+    "bpm": 72,
+    "seconds": 180,
+    "lufs": -16.7,
+    "source": "FreePD.com (archive.org/details/freepd), by Kevin MacLeod",
+    "licence": "Public domain, CC0 1.0: free for any use, no credit needed",
+    "used": []
+  },
+  {
+    "title": "Beat One",
+    "file": "beat-one.mp3",
+    "mood": [
+      "punchy",
+      "serious"
+    ],
+    "bpm": 80,
+    "seconds": 180,
+    "lufs": -16.46,
+    "source": "FreePD.com (archive.org/details/freepd), by Kevin MacLeod",
+    "licence": "Public domain, CC0 1.0: free for any use, no credit needed",
+    "used": []
+  }
+]

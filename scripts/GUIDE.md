@@ -253,12 +253,13 @@ A key or a password that was on screen is not safe just because it is blurred in
 ## 17. Music and sounds belong to the channel
 
 **Music is a choice for every video, never a habit.** The library is `Brand/music/`.
+- **The kit brings five free tracks** (public domain, no credit needed): upbeat, playful, curious, calm and punchy. They are in the folder `music` at the top of the plugin, beside `scripts`. The first time a video wants music and the library has none of them, run `node kit/music.mjs starter "<the plugin's folder>/music"` (carry the folder across with your file tools if the plugin is on another computer), and tell the user in one line that these came with the kit and that their own tracks can be added.
 - Decide the mood from the video first (a funny call, a calm explanation, a launch), then `node kit/music.mjs pick --mood ... --seconds ...`.
 - If nothing fits, do not take the nearest one. Find a track in the user's stock library or make one with a tool they switched on, then `music.mjs add` it with its source and licence.
-- **No music to be had** (an empty library, no stock library, no tool): say so before the render, in one line, with the two ways to get some (a file of their own into `Brand/music/`, or connecting a library). Then build for silence: every card gets its sound, the end card and the closing card together stay under three seconds, and no stretch without a voice runs longer than two.
+- **The user wants no music, or nothing fits and nothing can be found:** build for silence: every card gets its sound, the end card and the closing card together stay under three seconds, and no stretch without a voice runs longer than two.
 - Tell the user in one line, before the full render: which track, why it fits, and that they can swap it. After their yes, `music.mjs used`.
 - On a video over about five minutes, change the track at a chapter.
-- A good library starts with five: playful, curious, calm, upbeat and punchy. `music.mjs list` says which moods are missing. Offer to fill one when a video needs it, not all at once.
+- `music.mjs list` says which moods the library has no track for (the kit's five leave serious and tense open). Offer to fill one when a video needs it, not all at once.
 
 **Sounds are the opposite: the same twelve in every video**, so the channel sounds like itself. `sfx.mjs` puts them in the project. The kit's plain ones work from the first day. When the user wants their own, offer two or three for each job (their stock library first, then a generation tool), let them pick once, and `sfx.mjs save` them. After that they change only on the user's word.
 
