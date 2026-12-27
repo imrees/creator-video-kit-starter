@@ -56,14 +56,14 @@ if (cmd === 'add') {
     const hit = want.filter((m) => t.mood.includes(m)), close = want.filter((m) => !hit.includes(m) && t.mood.some((x) => near[m].includes(x)));
     const loops = secs && t.seconds ? Math.ceil(secs / t.seconds) : 1, last = recent?.title === t.title;
     const why = [hit.length ? `${hit.join(' and ')}, as asked` : close.length ? `close to ${close.join(' and ')}, not the same` : null, loops > 2 ? `would loop ${loops} times: use two tracks, or change at a chapter` : null, last ? `the last video used it too (${recent.video})` : t.used.length ? `used ${t.used.length} time(s) before` : 'not used yet'].filter(Boolean);
-    return {title: t.title, file: path.join(dir, t.file), fits: hit.length > 0, score: hit.length * 10 + close.length * 3 - (last ? 4 : 0) - Math.max(0, loops - 2) - t.used.length * 0.3, bpm: t.bpm, seconds: t.seconds, why: why.join('; ')};
+    return {title: t.title, file: path.join(dir, t.file), credit: t.credit, fits: hit.length > 0, score: hit.length * 10 + close.length * 3 - (last ? 4 : 0) - Math.max(0, loops - 2) - t.used.length * 0.3, bpm: t.bpm, seconds: t.seconds, why: why.join('; ')};
   }).filter((t) => t.score > 0).sort((a, b) => b.score - a.score);
   const fits = ranked.filter((t) => t.fits);
   done('MUSIC', {status: fits.length ? 'ok' : 'look', mood: want, choices: ranked.slice(0, 4),
     say: fits.length ? 'take the first one unless the picture says otherwise, and tell the user in one line, before the full render, which track it is and why' : lib.length ? 'no saved track has this mood. If the kit\'s own five tracks are not in the library yet, add them first (music.mjs starter). Do not take the nearest one out of habit: find one in the user\'s stock library or make one with a tool they switched on, then add it here' : 'the library is empty: use a track the user gives, their stock library, or a tool they switched on, then add it here'});
 } else if (cmd === 'used') {
   const t = lib.find((x) => x.title.toLowerCase() === String(what ?? '').toLowerCase()); if (!t) fail(`no track called "${what}" in the library`, 2); if (!o.video) fail('say which video: --video <project folder name>', 2);
-  if (!t.used.some((u) => u.video === String(o.video))) t.used.push({video: String(o.video), date: new Date().toISOString().slice(0, 10)}); save(); done('MUSIC', {status: 'ok', title: t.title, used: t.used});
+  if (!t.used.some((u) => u.video === String(o.video))) t.used.push({video: String(o.video), date: new Date().toISOString().slice(0, 10)}); save(); done('MUSIC', {status: 'ok', title: t.title, used: t.used, ...(t.credit ? {credit: t.credit, say: 'this track has a credit line: put it as the last line of the video\'s description, and tell the user in one line that it is there and that they may remove it'} : {})});
 } else if (cmd === 'starter') {
   // The kit ships five tracks of its own (by Professor Gargi, free to use in the user's videos) in the folder "music" at the top of the plugin, beside "scripts". They go into the
   // channel's library once, with their source and licence, so a new user never gets a silent video for want of a track.

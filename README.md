@@ -61,7 +61,7 @@ Five skills (Next Video, OpenScreen Studio, Face Video, Site Video, Explainer Li
 
 ## Music
 
-The kit comes with five tracks by Professor Gargi, one for each mood: upbeat, playful, curious, calm and punchy. Use them in any video you make, client work included, without credit. Add your own tracks whenever you like.
+The kit comes with five tracks by Professor Gargi, one for each mood: upbeat, playful, curious, calm and punchy. Use them in any video you make, client work included. The kit adds a one-line music credit to the description it writes for you; it's welcome, not required, and you can remove it. Add your own tracks whenever you like.
 
 ## Show what you made
 
